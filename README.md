@@ -5,8 +5,6 @@ I'm a [Data Engineer](https://www.linkedin.com/in/keeganpatton/) who loves to so
 
 I am a life-long skateboarder, and apply the same approach to coding as I do skating! Feel free to [reach out to me](https://www.keeganpatton.dev/contact) anytime!
 
-https://github.com/user-attachments/assets/ae340880-1c9f-4581-a348-03ba312514c4
-
 
 
 
