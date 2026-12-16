@@ -12,6 +12,14 @@ Check out my [personal site](https://www.keeganpatton.dev/) where I showcase wha
 - **[project_hydra](https://github.com/dbo-keeganpatton/project_hydra)**: a declarative, Nix-based, highly available K3s home lab, built for reproducibility, resilience and security research.
 - **[nix_dotfiles](https://github.com/dbo-keeganpatton/nix_dotfiles)**: my NixOS + Hyprland setup, managed as a flake.
 
+### Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [Development Factory](https://keeganpatton.dev/blog/development-factory) <sub>Dec 05, 2026</sub>
+- [Project Honda Afford](https://keeganpatton.dev/blog/honda-afford) <sub>Jul 19, 2026</sub>
+- [Hello, Universe](https://keeganpatton.dev/blog/hello-universe) <sub>Jun 30, 2026</sub>
+<!-- BLOG-POST-LIST:END -->
+
 ### Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
