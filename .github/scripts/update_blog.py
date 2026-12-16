@@ -8,7 +8,7 @@ from pathlib import Path
 
 FEED_URL = "https://www.keeganpatton.dev/feed.xml"
 README = Path("README.md")
-LIMIT = 5
+LIMIT = 1
 START, END = "<!-- BLOG-POST-LIST:START -->", "<!-- BLOG-POST-LIST:END -->"
 
 
