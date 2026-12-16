@@ -12,18 +12,6 @@ Check out my [personal site](https://www.keeganpatton.dev/) where I showcase wha
 - **[project_hydra](https://github.com/dbo-keeganpatton/project_hydra)**: a declarative, Nix-based, highly available K3s home lab, built for reproducibility, resilience and security research.
 - **[nix_dotfiles](https://github.com/dbo-keeganpatton/nix_dotfiles)**: my NixOS + Hyprland setup, managed as a flake.
 
-### Other projects
-
-| Project | What it is |
-| --- | --- |
-| [GoQuery](https://github.com/dbo-keeganpatton/GoQuery) | Go tool that exports full BigQuery results to CSV, with OAuth browser auth |
-| [fantasci](https://github.com/dbo-keeganpatton/fantasci) | Collaborative storytelling web app with git-style forks and merge requests |
-| [thrasher_data_pipeline](https://github.com/dbo-keeganpatton/thrasher_data_pipeline) | Python pipeline that extracts Thrasher Magazine site data into Postgres |
-| [c-_gcp_pipeline](https://github.com/dbo-keeganpatton/c-_gcp_pipeline) | C# app that pulls data from GCP and loads it into Postgres |
-| [united_community_referral_tool](https://github.com/dbo-keeganpatton/united_community_referral_tool) | Geo-location tool connecting Louisville, KY volunteers with at-risk people who need assistance |
-| [family_budget_app](https://github.com/dbo-keeganpatton/family_budget_app) | Streamlit app for my family's monthly budget |
-| [Text_Skate](https://github.com/dbo-keeganpatton/Text_Skate) | A text-based skateboarding game for the command line |
-
 ### Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
