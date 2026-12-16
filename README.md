@@ -12,7 +12,7 @@ Check out my [personal site](https://www.keeganpatton.dev/) where I showcase wha
 - **[project_hydra](https://github.com/dbo-keeganpatton/project_hydra)**: a declarative, Nix-based, highly available K3s home lab, built for reproducibility, resilience and security research.
 - **[nix_dotfiles](https://github.com/dbo-keeganpatton/nix_dotfiles)**: my NixOS + Hyprland setup, managed as a flake.
 
-### Latest Blog Post
+### Check out my blog
 
 <!-- BLOG-POST-LIST:START -->
 - [Development Factory](https://keeganpatton.dev/blog/development-factory) <sub>Dec 05, 2026</sub>
