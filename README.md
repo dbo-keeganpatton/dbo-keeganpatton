@@ -4,7 +4,7 @@ I'm a [Data Engineer](https://www.linkedin.com/in/keeganpatton/) who loves to so
 
 Check out my [personal site](https://www.keeganpatton.dev/) where I showcase what I'm working on, or use the contact form there to [reach out](https://www.keeganpatton.dev/) anytime!
 
-### Ongoing Projects
+### Some of my stuff
 
 - **[eyelady](https://github.com/dbo-keeganpatton/eyelady)**: a TypeScript web project supporting [Eyelady.NET](https://www.eyelady.net).
 - **[personal-website-2.0](https://github.com/dbo-keeganpatton/personal-website-2.0)**: a Next.js / TypeScript rewrite of my personal site.
@@ -12,13 +12,11 @@ Check out my [personal site](https://www.keeganpatton.dev/) where I showcase wha
 - **[project_hydra](https://github.com/dbo-keeganpatton/project_hydra)**: a declarative, Nix-based, highly available K3s home lab, built for reproducibility, resilience and security research.
 - **[nix_dotfiles](https://github.com/dbo-keeganpatton/nix_dotfiles)**: my NixOS + Hyprland setup, managed as a flake.
 
-### Check out my blog
+### Blog
 
 <!-- BLOG-POST-LIST:START -->
 - [Development Factory](https://keeganpatton.dev/blog/development-factory) <sub>Dec 05, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
-
-### Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL / Postgres](https://img.shields.io/badge/Postgres-4169E1?logo=postgresql&logoColor=white)
