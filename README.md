@@ -1,8 +1,6 @@
-## Hi! I'm Keegan..
+## Hi There...
 
-I'm a [Data Engineer](https://www.linkedin.com/in/keeganpatton/) who loves to solve problems and tinker with data engineering, application design, and infrastructure. I'm a life-long skateboarder, and I apply the same approach to coding as I do skating.
-
-Check out my [personal site](https://www.keeganpatton.dev/) where I showcase what I'm working on, or use the contact form there to [reach out](https://www.keeganpatton.dev/) anytime!
+Currently a [Data Engineer](https://www.linkedin.com/in/keeganpatton/).. check out my [Personal Site](https://www.keeganpatton.dev/) to reach out
 
 ### Some of my stuff
 
